@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <title>The Element — About</title>
+</head>
+<body>
+
+  <nav class="navbar sticky-top navbar-expand-sm navbar_coca_cola">
+    <div class="container">
+      <a class="navbar-brand logo" href="index.html">
+        <h1>The</h1>
+        <h2>Element</h2>
+        <h3>Gallery</h3>
+        <p>Four elements. One culture. Three objects.</p>
+      </a>
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-sm-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#"
+              id="galleryDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Gallery
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="galleryDropdown">
+              <li><a class="dropdown-item" href="turntable.html">Turntable</a></li>
+              <li><a class="dropdown-item" href="boombox.html">Boombox</a></li>
+              <li><a class="dropdown-item" href="microphone.html">Microphone</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>About The Element</h1>
+      <p>How it was built and why</p>
+    </div>
+  </div>
+
+  <div class="container my-5">
+    <div class="row g-4">
+
+      <div class="col-12">
+        <div class="info-panel">
+          <h2>Development Screenshots</h2>
+          <p>Screenshots taken during development of The Element.</p>
+          <div id="screenshotCarousel" class="carousel slide mt-3" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="0" class="active"></button>
+              <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="1"></button>
+              <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="assets/images/PROCESS_1.PNG" class="d-block w-100" alt="Development screenshot 1" style="height:400px; object-fit:contain; background:#2a1f0f; border-radius:0.5rem;">
+                <div class="carousel-caption-box"><p>Animation development</p></div>
+              </div>
+              <div class="carousel-item">
+                <img src="assets/images/process_2.PNG" class="d-block w-100" alt="Development screenshot 2" style="height:400px; object-fit:contain; background:#2a1f0f; border-radius:0.5rem;">
+                <div class="carousel-caption-box"><p>Geometry development</p></div>
+              </div>
+              <div class="carousel-item">
+                <img src="assets/images/process_3.png" class="d-block w-100" alt="Development screenshot 3" style="height:400px; object-fit:contain; background:#2a1f0f; border-radius:0.5rem;">
+                <div class="carousel-caption-box"><p>Mobile framing of The Element</p></div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#screenshotCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#screenshotCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Make sure its aligned -->
+      <div class="col-md-6">
+
+        <div class="info-panel mb-4">
+          <h2>The Concept</h2>
+          <p>The Element is a 3D web gallery celebrating the iconic objects that built hip hop culture. The project combines 3D modelling, web development and interactive design to create an immersive experience around three key objects.</p>
+        </div>
+
+        <div class="info-panel mb-4">
+          <h2>3D Models</h2>
+          <p>All three 3D models were created in Blender using primitive mesh objects, modifiers and materials.</p>
+          <ul class="fact-list">
+            <li>Started with basic shapes (cube, cylinder, sphere)</li>
+            <li>Added loop cuts using Ctrl+R for geometry detail, manipulated through extruding</li>
+            <li>Applied Bevel modifiers for smooth edges for a more hyperrealistic image</li>
+            <li>Applied Shade Smooth for realistic surfaces</li>
+            <li>Geometry optimised — only necessary polygons used, no redundant faces</li>
+            <li>Materials set with physically based rendering values (PBR) — Metallic and Roughness — appropriate for the real world objects</li>
+            <li>Exported as glTF 2.0 (.glb) for web integration</li>
+            <li>Tonearm animation created using Blender keyframes from frame 1 to 120</li>
+            <li>Multiple camera angles rendered to show models from all sides</li>
+          </ul>
+        </div>
+
+        <div class="info-panel mb-4">
+          <h2>Camera & Lighting</h2>
+          <p>Each 3D model was set up with a professional 3-point lighting system in both Blender and Three.js:</p>
+          <ul class="fact-list">
+            <li><strong>Key light</strong> — main Area light positioned above at power 400, provides primary illumination</li>
+            <li><strong>Fill light</strong> — softer side light at power 200, reduces harsh shadows</li>
+            <li><strong>Rim light</strong> — back light at power 100, creates edge definition and depth</li>
+            <li>All lighting recreated in Three.js using DirectionalLight and AmbientLight for browser rendering</li>
+            <li>Users can toggle lighting on and off via the Light On/Off button on each model page</li>
+            <li>OrbitControls allows users to freely rotate, zoom and pan around each model</li>
+            <li>Reset button returns camera to optimal viewing angle for each object</li>
+          </ul>
+        </div>
+
+        <div class="info-panel mb-4">
+          <h2>Design Choices</h2>
+          <p>The colour scheme uses warm brown tones — chosen to mirror the mellow mood of chill hip hop and the vibe of the website.</p>
+          <p>Bootstrap 5 was used throughout to ensure the layout is fully responsive across mobile, tablet and desktop screen sizes.</p>
+          <p>The typography uses Oswald for headings — a bold, striking and condensed font that feels urban and modern — accompanied by Open Sans for body text for readability.</p>
+        </div>
+
+        <div class="info-panel mb-4">
+          <h2>Project Links</h2>
+          <ul class="fact-list">
+            <li><strong>ITS Server URL:</strong> <a href="http://users.sussex.ac.uk/~vn93/3dapp/3dwebapp/" style="color:#865D36;"> http://users.sussex.ac.uk/~vn93/3dapp/3dwebapp/</a></li>/a></li>
+            <li><strong>GitHub Codebase:</strong> <a href="#" style="color:#865D36;">ADD MY  GITHUB URL HERE</a></li>
+            <li><strong>GitHub 3D Models:</strong> <a href="#" style="color:#865D36;">ADD MY  GITHUB MODELS URL HERE</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Make sure its aligned?-->
+      <div class="col-md-6">
+
+        <div class="info-panel mb-4">
+          <h2>Technologies Used</h2>
+          <ul class="fact-list">
+            <li><strong>Blender</strong> — 3D modelling and rendering</li>
+            <li><strong>Three.js</strong> — embedding and interacting with 3D models in the browser</li>
+            <li><strong>HTML5</strong> — page structure and markup</li>
+            <li><strong>CSS3</strong> — custom styling and responsive breakpoints</li>
+            <li><strong>Bootstrap 5</strong> — responsive grid layout and components</li>
+            <li><strong>JavaScript</strong> — model interaction, animations and button logic</li>
+            <li><strong>Google Fonts</strong> — Oswald and Open Sans typefaces</li>
+          </ul>
+        </div>
+
+        <div class="info-panel mb-4">
+          <h2>Accessibility</h2>
+          <ul class="fact-list">
+            <li>All images have descriptive alt text</li>
+            <li>High contrast between text and background colours</li>
+            <li>Semantic HTML5 elements used throughout</li>
+            <li>Aria labels on all navigation and social links</li>
+            <li>Responsive design works across all screen sizes</li>
+            <li>Buttons have clear labels and icons</li>
+            <li>Keyboard navigable navbar and dropdowns</li>
+            <li>Different colour change available for the 3D models</li>
+          </ul>
+        </div>
+
+        <div class="info-panel mb-4">
+          <h2>Testing</h2>
+          <p>The site was tested across the following:</p>
+          <ul class="fact-list">
+            <li>Chrome — desktop and mobile view</li>
+            <li>Chrome DevTools — iPhone X, iPad, desktop breakpoints</li>
+            <li>All navigation links tested and working</li>
+            <li>Carousel tested on mobile and desktop</li>
+            <li>Dropdown menu tested on mobile hamburger</li>
+            <li>All 3D model interaction buttons tested</li>
+            <li>Wireframe, rotate, colour swap, animation buttons all functional</li>
+            <li>Animations tested such as tonearm swing, boombox boogie and microphone twirl all trigger correctly</li>
+          </ul>
+        </div>
+
+        <div class="info-panel mb-4">
+          <h2>Statement of Originality</h2>
+          <p>This project is my own original work. All 3D models were created by me in Blender. The website was built from scratch using HTML5, CSS3, Bootstrap 5 and JavaScript. Three.js was used for 3D model integration following the official Three.js documentation. W3 Schools helped with implementing fundamental structure across the webpages, which led to me working around and adapting the templates from the labs.</p>
+          <h3 class="mt-3">References</h3>
+          <ul class="fact-list">
+            <li>Three.js — threejs.org</li>
+            <li>W3 Schools — w3schools.com</li>
+            <li>Bootstrap 5 — getbootstrap.com</li>
+            <li>Google Fonts — fonts.google.com</li>
+            <li>Blender — blender.org</li>
+            <li> Asets used were downloaded from royalty free sites, such as Splash.com and freesounds.org</li>
+          </ul>
+        </div>
+
+        <div class="info-panel mb-4">
+          <h2>Deeper Understanding Statement</h2>
+          <p>The following additional features were implemented beyond the laboratory tutorials:</p>
+          <ul class="fact-list">
+            <li><strong>Three.js</strong> — used instead of X3DOM for 3D model integration, which was not taught in the labs. This allowed more flexible JavaScript control over the models.</li>
+            <li><strong>glTF 2.0 export</strong> — models exported in modern glTF format rather than the X3D format used in labs, requiring independent research into Blender export workflows.</li>
+            <li><strong>Custom JavaScript animations</strong> : tonearm swing, boombox boogie and microphone twirl were coded using Three.js animation loops, tailored to each personalised model.</li>
+            <li><strong>Bootstrap 5 Carousel</strong> was used beyond the lab template to create an interactive homepage gallery and screenshot evidence carousel on the about page.</li>
+          
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="navbar-text copyright"><p>&copy; 2024 The Element</p></div>
+    <div class="social">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-square"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="GitHub"><i class="fab fa-github-square"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+</body>
+</html>
